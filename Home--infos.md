@@ -1,8 +1,6 @@
 Welcome to the FestivalFilmPleinAir wiki!
 
-Ce 1er projet eut pour objectif d'apprendre et maitriser bootstrap, le css , le html et creer un simple projet
-
-💡 Objectifs d'apprentissage :
+Ce 1er projet eut pour 💡 Objectifs d'apprentissage :
 
 - Utilisation de la structure HTML de base.
 - Intégration de Bootstrap pour la mise en page responsive.
